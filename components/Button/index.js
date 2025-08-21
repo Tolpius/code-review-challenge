@@ -16,6 +16,6 @@ export const Button = ({ setProduct, produkt, productToBuy }) => {
 const StyledButton = styled.button`
   appearance: none;
   border: none;
-  background: hotpink;
+  background: blue;
   padding: 0.5rem;
 `;
